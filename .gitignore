@@ -1,0 +1,6 @@
+# Approved design handoff files are reference material, not application code.
+/app/utaskai-ui-handoff/
+
+# Working requirement notes are kept locally unless we decide to version them later.
+/docs/
+
