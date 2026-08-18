@@ -54,20 +54,20 @@ background: linear-gradient(
   #24c9cd 72%,
   #df59d6 100%
 );
-
+```
 
 The gradient may be used for:
 
-The uTaskAI logo
-Primary buttons
-Important icons
-Selected items
-Animated heading underlines
-Small decorative accents
+- The uTaskAI logo
+- Primary buttons
+- Important icons
+- Selected items
+- Animated heading underlines
+- Small decorative accents
 
 Do not use the full gradient behind large areas of body text.
 
-Backgrounds
+## Backgrounds
 
 The main background should remain white.
 
@@ -75,53 +75,56 @@ Soft gray or light purple backgrounds may be used to separate sections.
 
 Dark or gradient backgrounds may be used selectively for:
 
-Pricing sections
-Calls to action
-Footers
-Important promotional areas
-Typography
+- Pricing sections
+- Calls to action
+- Footers
+- Important promotional areas
+
+## Typography
 
 Use clean, modern, readable typography.
 
 Headings should:
 
-Be bold
-Use tight letter spacing
-Be easy to scan
-Clearly separate page sections
+- Be bold
+- Use tight letter spacing
+- Be easy to scan
+- Clearly separate page sections
 
 Body text should:
 
-Use dark or muted text colors
-Have comfortable line spacing
-Avoid long, dense paragraphs
-Be written in simple language
-Components
+- Use dark or muted text colors
+- Have comfortable line spacing
+- Avoid long, dense paragraphs
+- Be written in simple language
+
+## Components
 
 Cards should generally use:
 
-White backgrounds
-Rounded corners
-Light borders
-Soft shadows
-Generous internal spacing
+- White backgrounds
+- Rounded corners
+- Light borders
+- Soft shadows
+- Generous internal spacing
 
 Buttons should generally use:
 
-Rounded corners
-Clear labels
-Strong color contrast
-Purple-to-blue gradients for primary actions
-Subtle hover movement
+- Rounded corners
+- Clear labels
+- Strong color contrast
+- Purple-to-blue gradients for primary actions
+- Subtle hover movement
 
 Forms should use:
 
-Clearly visible labels or accessible hidden labels
-Rounded inputs
-Light borders
-Visible focus states
-Friendly validation messages
-Spacing
+- Clearly visible labels or accessible hidden labels
+- Rounded inputs
+- Light borders
+- Visible focus states
+- Friendly validation messages
+
+## Spacing
 
 Use generous whitespace between sections.
 
@@ -129,90 +132,94 @@ Avoid placing too many elements close together.
 
 The interface should feel calm and manageable, especially for users who may already feel overwhelmed by their tasks.
 
-Animations
+## Animations
 
 Major section headings may have a short animated gradient underline.
 
 Animations should be:
 
-Subtle
-Smooth
-Purposeful
-Non-distracting
+- Subtle
+- Smooth
+- Purposeful
+- Non-distracting
 
 Do not add large or constant animations that make reading difficult.
 
 Always support reduced-motion preferences:
 
+```css
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;
     transition: none !important;
   }
 }
-Responsive Design
+```
+
+## Responsive Design
 
 The website must work on:
 
-Desktop computers
-Tablets
-Mobile phones
+- Desktop computers
+- Tablets
+- Mobile phones
 
 Preserve:
 
-Readable text sizes
-Touch-friendly buttons
-Proper card stacking
-Mobile navigation behavior
-Responsive forms
-The mobile application mockup
+- Readable text sizes
+- Touch-friendly buttons
+- Proper card stacking
+- Mobile navigation behavior
+- Responsive forms
+- The mobile application mockup
 
 Test important changes at desktop and mobile widths.
 
-Accessibility
+## Accessibility
 
 Maintain:
 
-Sufficient color contrast
-Keyboard-accessible controls
-Visible focus states
-Semantic headings
-Form labels
-Descriptive button text
-Reduced-motion support
+- Sufficient color contrast
+- Keyboard-accessible controls
+- Visible focus states
+- Semantic headings
+- Form labels
+- Descriptive button text
+- Reduced-motion support
 
 Do not communicate important information using color alone.
 
-Approved Landing-Page Elements
+## Approved Landing-Page Elements
 
 Preserve the existing:
 
-uTaskAI logo treatment
-Navigation
-Hero section
-“Don't just list it. Get it done.” headline
-Mobile application mockup
-Everyday-task categories
-Three-step explanation
-Interactive task examples
-$4.99 founding-price section
-Early-access section
-Footer
-Animated gradient heading lines
-Protecting the Approved Design
+- uTaskAI logo treatment
+- Navigation
+- Hero section
+- “Don't just list it. Get it done.” headline
+- Mobile application mockup
+- Everyday-task categories
+- Three-step explanation
+- Interactive task examples
+- $4.99 founding-price section
+- Early-access section
+- Footer
+- Animated gradient heading lines
+
+## Protecting the Approved Design
 
 Before making a visual change, Codex should determine whether the user specifically requested it.
 
 Do not automatically:
 
-Replace the color palette
-Change the typography
-Remove animations
-Rearrange sections
-Rewrite approved wording
-Replace custom components with generic templates
-Introduce a dark main background
-Remove responsive behavior
-Simplify the mobile mockup
+- Replace the color palette
+- Change the typography
+- Remove animations
+- Rearrange sections
+- Rewrite approved wording
+- Replace custom components with generic templates
+- Introduce a dark main background
+- Remove responsive behavior
+- Simplify the mobile mockup
 
 Technical changes should preserve the approved visual appearance.
